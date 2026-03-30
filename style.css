@@ -1,0 +1,226 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: antiquewhite;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+.home {
+    min-height: 100vh;
+    text-align: center;
+    color: aliceblue;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.649)),
+        url(https://alfaroukroute.github.io/Fokir/img/slider/slider-02.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.color {
+    color: #c0392b;
+    margin-top: 300px;
+}
+
+
+.photo {
+    margin-left: 15%;
+    padding: top 40px 40px;
+    margin-top: 50px;
+    float: left;
+
+}
+
+.hello {
+    width: 400px;
+    float: left;
+    margin-left: 10%;
+    margin-top: 50px;
+
+}
+
+.profile {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.info {
+    width: 48%;
+}
+
+.info p {
+    margin: 15px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.info span {
+    font-weight: bold;
+    color: #000;
+}
+
+.buttons {
+    display: inline-block;
+}
+
+.btn {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #c0392b;
+}
+
+
+
+.clr {
+    clear: both;
+}
+
+
+
+.our-services {
+    background-color: rgb(235, 232, 232);
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+.marg {
+    padding: 60px;
+    font-weight: 800;
+}
+
+.ui {
+    width: 25%;
+    text-align: center;
+    float: left;
+    margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+.clr {
+    clear: both;
+}
+
+
+
+
+#our-portfolio {
+    text-align: center;
+}
+
+.hour img {
+    width: 350px;
+    margin-top: 5%;
+    float: none;
+}
+
+.clr {
+    clear: both;
+}
+
+.hour-to img {
+    width: 350px;
+    float: none;
+    margin-top: 3%;
+}
+
+
+.our-blog {
+    background-color: rgba(174, 173, 173, 0.648);
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 15px;
+}
+
+.videos {
+    width: 400px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    margin: 10px;
+}
+
+.videos img {
+    width: 100%;
+
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+}
+
+.container {
+    width: 60%;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    position: relative;
+}
+
+
+
+form {
+    text-align: left;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row input {
+    width: 50%;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+.full {
+    width: 100%;
+}
+
+button {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #c0392b;
+}
